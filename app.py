@@ -37,10 +37,10 @@ GIFTS = {
         "title": "You're a coffee soul ☕",
         "image": "coffee.jpeg",
         "notes": [
-            "You are my sunshine, even before your first cup.",
-            "May your coffee stay warm and your heart even warmer.",
-            "You're like the perfect brew: rich, comforting and impossible to replace.",
-            "Every time you lift this cup, remember someone is glad you're here.",
+            "You help people grow. May this cup remind you how far your impact reaches.",
+            "Behind many confident teammates is an HR manager who listened. Thank you for being that person.",
+            "Your strength steadies the team, even on the busiest days.",
+            "Here's to a new year of purpose, proud moments and coffee that stays warm.",
         ],
     },
     "water": {
