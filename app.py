@@ -6,7 +6,7 @@ SANTA_NAME = "Your Secret Santa"  # change the sign-off if you like
 
 # (question, [(answer, points 0-3), ...])
 COFFEE = [
-    ("The office is buzzing and everyone needs HR at once. What powers your calm?",
+    ("The office is buzzing and everyone needs you at once. What powers your calm?",
      [("A strong cup of coffee", 3), ("A quick cappuccino, then action", 2), ("A cup of tea", 1), ("A long drink of water", 0)]),
     ("You've just helped a colleague grow. How do you celebrate that win?",
      [("With my favourite coffee", 3), ("With a creamy latte", 2), ("With a sweet treat", 1), ("With a chilled drink", 0)]),
@@ -37,10 +37,10 @@ GIFTS = {
         "title": "You're a coffee soul ☕",
         "image": "coffee.jpeg",
         "notes": [
-            "You help people grow. May this cup remind you how far your impact reaches.",
-            "Behind many confident teammates is an HR manager who listened. Thank you for being that person.",
-            "Your strength steadies the team, even on the busiest days.",
-            "Here's to a new year of purpose, proud moments and coffee that stays warm.",
+            "You bring so much warmth to others. This is your reminder to keep some for yourself.",
+            "One cup, endless possibilities: for fresh ideas, honest chats and proud moments.",
+            "Like good coffee, you're warm, energising and quietly strong.",
+            "Take a sip, take a pause. What you do matters more than you know.",
         ],
     },
     "water": {
