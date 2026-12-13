@@ -6,14 +6,15 @@ SANTA_NAME = "Your Secret Santa"  # change the sign-off if you like
 
 # (question, [(answer, points 0-3), ...])
 COFFEE = [
-    ("It's 7 a.m. What gets you out of bed?",
-     [("The smell of fresh coffee", 3), ("A promise of coffee later", 2), ("My alarm, sadly", 1), ("A big glass of water", 0)]),
-    ("Pick your holiday treat.",
-     [("A gingerbread latte", 3), ("A creamy mocha", 2), ("Hot chocolate", 1), ("Something iced and fruity", 0)]),
-    ("How many cups of coffee make a good day?",
-     [("Who's counting?", 3), ("Two", 2), ("One", 1), ("None", 0)]),
-    ("A friend says, “Let's catch up.” You suggest…",
-     [("That cosy coffee shop", 3), ("Cappuccinos at home", 2), ("Anywhere with snacks", 1), ("A long walk", 0)]),
+    ("The office is buzzing and everyone needs HR at once. What powers your calm?",
+     [("A strong cup of coffee", 3), ("A quick cappuccino, then action", 2), ("A cup of tea", 1), ("A long drink of water", 0)]),
+    ("You've just helped a colleague grow. How do you celebrate that win?",
+     [("With my favourite coffee", 3), ("With a creamy latte", 2), ("With a sweet treat", 1), ("With a chilled drink", 0)]),
+    ("Before a big people decision, what helps you think clearly?",
+     [("A quiet moment with coffee", 3), ("Coffee and my notebook", 2), ("A chat with a trusted teammate", 1), ("A glass of water and fresh air", 0)]),
+    ("Which strength do you most love bringing to your team?",
+     [("Warmth that makes people open up, like a good brew", 3), ("Energy that gets everyone started", 2),
+      ("Balance when things get busy", 1), ("Freshness that keeps everyone going", 0)]),
 ]
 WATER = [
     ("What's always beside you at your desk?",
